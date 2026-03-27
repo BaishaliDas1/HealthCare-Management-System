@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-slate-950: #020617;
+  --color-emerald-900: #064e3b;
+}
+
+body {
+  @apply text-slate-100 antialiased;
+  background-attachment: fixed;
+}
